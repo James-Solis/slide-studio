@@ -1,0 +1,15 @@
+{
+  "name": "slide-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design data-driven KPI slide decks in the browser and export them to PowerPoint.",
+  "author": "James Solis (https://github.com/James-Solis)",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "bash tests/run.sh"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0",
+    "pptxgenjs": "4.0.1"
+  }
+}
